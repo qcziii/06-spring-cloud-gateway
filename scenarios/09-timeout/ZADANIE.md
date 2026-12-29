@@ -31,4 +31,4 @@ curl -i -w '\nczas: %{time_total}s\n' 'http://localhost:8080/api/users/reports/m
 
 ## Kiedy skończysz
 
-`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`. Omówienie rozwiązania przedstawi prowadzący po zajęciach.
+`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`.

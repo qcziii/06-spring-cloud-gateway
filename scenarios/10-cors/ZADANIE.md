@@ -36,4 +36,4 @@ curl -si -H 'Origin: http://localhost:3000' http://localhost:8080/api/users/1 | 
 
 ## Kiedy skończysz
 
-`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`. Omówienie rozwiązania przedstawi prowadzący po zajęciach.
+`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`.

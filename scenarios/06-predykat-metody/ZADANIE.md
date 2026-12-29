@@ -32,4 +32,4 @@ curl -i -X POST -H 'Content-Type: application/json' -d '{"product":"kawa"}' http
 
 ## Kiedy skończysz
 
-`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`. Omówienie rozwiązania przedstawi prowadzący po zajęciach.
+`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`.

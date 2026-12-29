@@ -31,4 +31,4 @@ curl -i -H 'X-Api-Key: kurs-2026' http://localhost:8080/api/users/1  # ???
 
 ## Kiedy skończysz
 
-`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`. Omówienie rozwiązania przedstawi prowadzący po zajęciach.
+`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`.
